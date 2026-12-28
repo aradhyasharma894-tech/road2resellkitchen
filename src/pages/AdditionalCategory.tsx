@@ -39,9 +39,9 @@ const data: Record<
   }
 > = {
   "camera-lenses": {
-    title: "Sell Camera Lenses in Toronto & GTA",
-    h1: "Sell camera lenses in Toronto & the GTA",
-    desc: "Request a quote for used camera lenses in Toronto and the GTA. Tell Road2Resell the lens brand, mount, model and condition to start a review.",
+    title: "Sell Camera Lenses in Kitchener, Guelph & Cambridge, Ontario",
+    h1: "Sell camera lenses in Kitchener, Guelph & Cambridge, Ontario & the Kitchener, Guelph & Cambridge area",
+    desc: "Request a quote for used camera lenses in Kitchener, Guelph & Cambridge, Ontario. Tell Road2Resell the lens brand, mount, model and condition to start a review.",
     image: "/images/rr-camera-lenses.jpg",
     icon: Camera,
     models: [
@@ -83,13 +83,13 @@ const data: Record<
       "Road2Resell accepts quote requests for compatible camera lenses from popular manufacturers. Share the exact lens model, mount and optical condition so the team can review it.",
     video: "camera lens",
     keywords:
-      "sell camera lens Toronto, sell used camera lenses GTA, sell Canon lens Toronto, sell Sony lens Toronto, sell Nikon lens GTA",
+      "sell camera lens Kitchener, Guelph & Cambridge, Ontario, sell used camera lenses Kitchener, Guelph & Cambridge area, sell Canon lens Kitchener, Guelph & Cambridge, Ontario, sell Sony lens Kitchener, Guelph & Cambridge, Ontario, sell Nikon lens Kitchener, Guelph & Cambridge area",
   },
 
   "ai-glasses": {
-    title: "Sell AI Smart Glasses in Toronto & GTA",
-    h1: "Sell AI glasses in Toronto & the GTA",
-    desc: "Looking to sell AI smart glasses in Toronto? Submit your Ray-Ban Meta or other smart glasses with model, condition and included accessories for a quote.",
+    title: "Sell AI Smart Glasses in Kitchener, Guelph & Cambridge, Ontario",
+    h1: "Sell AI glasses in Kitchener, Guelph & Cambridge, Ontario & the Kitchener, Guelph & Cambridge area",
+    desc: "Looking to sell AI smart glasses in Kitchener, Guelph & Cambridge, Ontario? Submit your Ray-Ban Meta or other smart glasses with model, condition and included accessories for a quote.",
     image: "/images/rr-ai-glasses.jpg",
     icon: Glasses,
     models: [
@@ -127,13 +127,13 @@ const data: Record<
       "Submit a request for camera-enabled and AI smart glasses. Include the model generation, frame style, lens condition and whether the charging case is included. Remove personal accounts before any handover.",
     video: "AI smart glasses",
     keywords:
-      "sell AI glasses Toronto, sell Ray-Ban Meta glasses GTA, sell smart glasses Toronto, sell Meta glasses",
+      "sell AI glasses Kitchener, Guelph & Cambridge, Ontario, sell Ray-Ban Meta glasses Kitchener, Guelph & Cambridge area, sell smart glasses Kitchener, Guelph & Cambridge, Ontario, sell Meta glasses",
   },
 
   "vr-headsets": {
-    title: "Sell VR Headsets in Toronto & GTA",
-    h1: "Sell VR headsets in Toronto & the GTA",
-    desc: "Request a quote for used VR and mixed-reality headsets in Toronto and the GTA. Include the headset model, controllers, sensors and condition.",
+    title: "Sell VR Headsets in Kitchener, Guelph & Cambridge, Ontario",
+    h1: "Sell VR headsets in Kitchener, Guelph & Cambridge, Ontario & the Kitchener, Guelph & Cambridge area",
+    desc: "Request a quote for used VR and mixed-reality headsets in Kitchener, Guelph & Cambridge, Ontario. Include the headset model, controllers, sensors and condition.",
     image: "/images/rr-vr-headset.webp",
     icon: Glasses,
     models: [
@@ -174,13 +174,13 @@ const data: Record<
       "Road2Resell can review quote requests for virtual-reality and mixed-reality headsets. Tell us the headset model, storage where relevant, controller set, lens condition and any tracking or display issues.",
     video: "VR headset",
     keywords:
-      "sell VR headset Toronto, sell Meta Quest GTA, sell PlayStation VR2 Toronto, sell virtual reality headset",
+      "sell VR headset Kitchener, Guelph & Cambridge, Ontario, sell Meta Quest Kitchener, Guelph & Cambridge area, sell PlayStation VR2 Kitchener, Guelph & Cambridge, Ontario, sell virtual reality headset",
   },
 
   speakers: {
-    title: "Sell Speakers in Toronto & GTA",
-    h1: "Sell speakers in Toronto & the GTA",
-    desc: "Sell or trade in used Bluetooth speakers, smart speakers, studio monitors and home audio equipment in Toronto and the GTA. Get a free cash quote from Road2Resell, with free doorstep pickup throughout the GTA and cash paid on the spot at collection.",
+    title: "Sell Speakers in Kitchener, Guelph & Cambridge, Ontario",
+    h1: "Sell speakers in Kitchener, Guelph & Cambridge, Ontario & the Kitchener, Guelph & Cambridge area",
+    desc: "Sell or trade in used Bluetooth speakers, smart speakers, studio monitors and home audio equipment in Kitchener, Guelph & Cambridge, Ontario. Get a free cash quote from Road2Resell, with free doorstep pickup throughout the Kitchener, Guelph & Cambridge area and cash paid on the spot at collection.",
     image: "/images/rr-speakers.webp",
     icon: Speaker,
     models: [
@@ -222,13 +222,13 @@ const data: Record<
       "From portable Bluetooth speakers to smart speakers, soundbars and studio monitors, send us the brand and model with a clear description of how the unit works. Include power adapters, cables and paired components.",
     video: "wireless speakers",
     keywords:
-      "sell speakers Toronto, sell used speakers GTA, sell Sonos Toronto, sell Bose speakers, sell JBL speaker Toronto",
+      "sell speakers Kitchener, Guelph & Cambridge, Ontario, sell used speakers Kitchener, Guelph & Cambridge area, sell Sonos Kitchener, Guelph & Cambridge, Ontario, sell Bose speakers, sell JBL speaker Kitchener, Guelph & Cambridge, Ontario",
   },
 
   "gaming-pc": {
-    title: "Sell Gaming PCs in Toronto & GTA",
-    h1: "Sell gaming PCs in Toronto & the GTA",
-    desc: "Request a quote for a used gaming desktop or custom PC in Toronto and the GTA. Share CPU, GPU, RAM, storage, condition and included peripherals.",
+    title: "Sell Gaming PCs in Kitchener, Guelph & Cambridge, Ontario",
+    h1: "Sell gaming PCs in Kitchener, Guelph & Cambridge, Ontario & the Kitchener, Guelph & Cambridge area",
+    desc: "Request a quote for a used gaming desktop or custom PC in Kitchener, Guelph & Cambridge, Ontario. Share CPU, GPU, RAM, storage, condition and included peripherals.",
     image: "/images/gamingpc.jpg",
     icon: Monitor,
     models: [
@@ -269,7 +269,7 @@ const data: Record<
       "For a gaming desktop, configuration is a major part of the review. Share the CPU and GPU models, memory, storage, cooling setup, operating condition and any known faults. Custom builds are welcome to submit for assessment.",
     video: "gaming PC",
     keywords:
-      "sell gaming PC Toronto, sell gaming computer GTA, sell custom gaming desktop Toronto, gaming PC buyer GTA",
+      "sell gaming PC Kitchener, Guelph & Cambridge, Ontario, sell gaming computer Kitchener, Guelph & Cambridge area, sell custom gaming desktop Kitchener, Guelph & Cambridge, Ontario, gaming PC buyer Kitchener, Guelph & Cambridge area",
   },
 };
 
@@ -320,10 +320,10 @@ export default function AdditionalCategory({
             Sell used {category.replace(/-/g, " ")} for{" "}
             {category === "gaming-pc" ? (
               <span className="text-[#315c43]">
-                cash in Toronto & the GTA.
+                cash in Kitchener, Guelph & Cambridge, Ontario & the Kitchener, Guelph & Cambridge area.
               </span>
             ) : (
-              "cash in Toronto & the GTA."
+              "cash in Kitchener, Guelph & Cambridge, Ontario & the Kitchener, Guelph & Cambridge area."
             )}
           </h2>
 
@@ -368,7 +368,7 @@ export default function AdditionalCategory({
             </h2>
             <p className="mt-4 text-sm text-[#758078]">
               Tell us which device you want to sell. We provide free doorstep
-              pickup throughout the GTA and pay cash on the spot at collection.
+              pickup throughout the Kitchener, Guelph & Cambridge area and pay cash on the spot at collection.
             </p>
           </div>
 
@@ -382,7 +382,7 @@ export default function AdditionalCategory({
         <div className="mx-auto grid max-w-[1320px] items-center gap-10 md:grid-cols-[1fr_1fr]">
           <div>
             <p className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-[.23em] text-[#52745c]">
-              <Icon size={15} /> SELL WITH ROAD2RESELL · TORONTO & GTA
+              <Icon size={15} /> SELL WITH ROAD2RESELL · Kitchener, Guelph & Cambridge, Ontario
             </p>
 
             <h1 className="mt-6 max-w-3xl text-4xl font-semibold leading-[1.03] tracking-[-.06em] md:text-6xl">
@@ -422,7 +422,7 @@ export default function AdditionalCategory({
                 <Check size={15} /> No-obligation request
               </span>
               <span className="flex items-center gap-2">
-                <Check size={15} /> Free doorstep pickup throughout the GTA
+                <Check size={15} /> Free doorstep pickup throughout the Kitchener, Guelph & Cambridge area
               </span>
               <span className="flex items-center gap-2">
                 <Check size={15} /> Cash paid on the spot

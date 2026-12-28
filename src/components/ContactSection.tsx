@@ -14,8 +14,8 @@ export const ContactSection = () => {
               <span className="text-green-500">Resell</span>
             </div>
             <p className="text-gray-300">
-              Sell iPhones, laptops, tablets, cameras, and other electronics in Toronto GTA.
-              Get instant cash for electronics at your doorstep. Convenient, safe, and eco-friendly electronics pickup in GTA.
+              Sell iPhones, laptops, tablets, cameras, and other electronics in Kitchener, Guelph & Cambridge, Ontario.
+              Get instant cash for electronics at your doorstep. Convenient, safe, and eco-friendly electronics pickup in Kitchener, Guelph & Cambridge area.
             </p>
           </div>
 
@@ -25,7 +25,7 @@ export const ContactSection = () => {
 
             <div className="flex items-center space-x-3 text-gray-300">
               <MapPin className="h-5 w-5 text-primary flex-shrink-0" />
-              <span>Toronto GTA – Electronics Pickup Available</span>
+              <span>Kitchener, Guelph & Cambridge, Ontario – Electronics Pickup Available</span>
             </div>
 
             {/* Clickable Phone */}
@@ -104,7 +104,7 @@ export const ContactSection = () => {
             &copy; 2025{" "}
             <span className="text-black">Road2</span>
             <span className="text-green-500">Resell</span>. All rights reserved.
-            Sell iPhones and electronics in Toronto GTA with instant cash.
+            Sell iPhones and electronics in Kitchener, Guelph & Cambridge, Ontario with instant cash.
           </p>
         </div>
       </div>
